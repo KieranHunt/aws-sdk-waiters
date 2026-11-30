@@ -63,6 +63,10 @@ For more, see [Every AWS SDK Waiter](https://kieran.casa/every-waiter/) on my bl
 | [codegurureviewer](https://github.com/aws/aws-sdk-java-v2/blob/master/services/codegurureviewer/src/main/resources/codegen-resources/waiters-2.json) | CodeReviewCompleted | DescribeCodeReview | 10s | 180 |
 | [codegurureviewer](https://github.com/aws/aws-sdk-java-v2/blob/master/services/codegurureviewer/src/main/resources/codegen-resources/waiters-2.json) | RepositoryAssociationSucceeded | DescribeRepositoryAssociation | 10s | 30 |
 | [continuum](https://github.com/aws/aws-sdk-java-v2/blob/master/services/continuum/src/main/resources/codegen-resources/waiters-2.json) | CodeScanSucceeded | GetCodeScan | 60s | 480 |
+| [credentialbrokercontrol](https://github.com/aws/aws-sdk-java-v2/blob/master/services/credentialbrokercontrol/src/main/resources/codegen-resources/waiters-2.json) | CredentialProviderDeleted | GetCredentialProvider | 2s | 60 |
+| [credentialbrokercontrol](https://github.com/aws/aws-sdk-java-v2/blob/master/services/credentialbrokercontrol/src/main/resources/codegen-resources/waiters-2.json) | CredentialProviderPoolDeleted | GetCredentialProviderPool | 2s | 60 |
+| [credentialbrokercontrol](https://github.com/aws/aws-sdk-java-v2/blob/master/services/credentialbrokercontrol/src/main/resources/codegen-resources/waiters-2.json) | CredentialProviderPoolReady | GetCredentialProviderPool | 2s | 60 |
+| [credentialbrokercontrol](https://github.com/aws/aws-sdk-java-v2/blob/master/services/credentialbrokercontrol/src/main/resources/codegen-resources/waiters-2.json) | CredentialProviderReady | GetCredentialProvider | 2s | 60 |
 | [databasemigration](https://github.com/aws/aws-sdk-java-v2/blob/master/services/databasemigration/src/main/resources/codegen-resources/waiters-2.json) | EndpointDeleted | DescribeEndpoints | 5s | 60 |
 | [databasemigration](https://github.com/aws/aws-sdk-java-v2/blob/master/services/databasemigration/src/main/resources/codegen-resources/waiters-2.json) | ExtensionPackAssociated | DescribeExtensionPackAssociations | 10s | 60 |
 | [databasemigration](https://github.com/aws/aws-sdk-java-v2/blob/master/services/databasemigration/src/main/resources/codegen-resources/waiters-2.json) | MetadataModelAssessed | DescribeMetadataModelAssessments | 30s | 360 |
@@ -125,6 +129,10 @@ For more, see [Every AWS SDK Waiter](https://kieran.casa/every-waiter/) on my bl
 | [ec2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ec2/src/main/resources/codegen-resources/waiters-2.json) | NatGatewayDeleted | DescribeNatGateways | 15s | 40 |
 | [ec2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ec2/src/main/resources/codegen-resources/waiters-2.json) | NetworkInterfaceAvailable | DescribeNetworkInterfaces | 20s | 10 |
 | [ec2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ec2/src/main/resources/codegen-resources/waiters-2.json) | PasswordDataAvailable | GetPasswordData | 15s | 40 |
+| [ec2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ec2/src/main/resources/codegen-resources/waiters-2.json) | SecondaryNetworkAclAssociationCreateComplete | DescribeSecondaryNetworkAclAssociations | 10s | 30 |
+| [ec2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ec2/src/main/resources/codegen-resources/waiters-2.json) | SecondaryNetworkAclAssociationDeleteComplete | DescribeSecondaryNetworkAclAssociations | 10s | 30 |
+| [ec2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ec2/src/main/resources/codegen-resources/waiters-2.json) | SecondaryNetworkAclCreateComplete | DescribeSecondaryNetworkAcls | 10s | 30 |
+| [ec2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ec2/src/main/resources/codegen-resources/waiters-2.json) | SecondaryNetworkAclDeleteComplete | DescribeSecondaryNetworkAcls | 10s | 30 |
 | [ec2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ec2/src/main/resources/codegen-resources/waiters-2.json) | SecondaryNetworkCreateComplete | DescribeSecondaryNetworks | 10s | 30 |
 | [ec2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ec2/src/main/resources/codegen-resources/waiters-2.json) | SecondaryNetworkDeleteComplete | DescribeSecondaryNetworks | 10s | 30 |
 | [ec2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ec2/src/main/resources/codegen-resources/waiters-2.json) | SecondarySubnetCreateComplete | DescribeSecondarySubnets | 10s | 30 |
@@ -138,6 +146,14 @@ For more, see [Every AWS SDK Waiter](https://kieran.casa/every-waiter/) on my bl
 | [ec2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ec2/src/main/resources/codegen-resources/waiters-2.json) | StoreImageTaskComplete | DescribeStoreImageTasks | 5s | 40 |
 | [ec2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ec2/src/main/resources/codegen-resources/waiters-2.json) | SubnetAvailable | DescribeSubnets | 15s | 40 |
 | [ec2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ec2/src/main/resources/codegen-resources/waiters-2.json) | SystemStatusOk | DescribeInstanceStatus | 15s | 40 |
+| [ec2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ec2/src/main/resources/codegen-resources/waiters-2.json) | VirtualEdgeNetworkGatewayCreateComplete | DescribeVirtualEdgeNetworkGateways | 10s | 30 |
+| [ec2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ec2/src/main/resources/codegen-resources/waiters-2.json) | VirtualEdgeNetworkGatewayDeleteComplete | DescribeVirtualEdgeNetworkGateways | 10s | 30 |
+| [ec2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ec2/src/main/resources/codegen-resources/waiters-2.json) | VirtualEdgeNetworkGatewayRouteTableAssociationCreateComplete | DescribeVirtualEdgeNetworkGatewayRouteTableAssociations | 10s | 30 |
+| [ec2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ec2/src/main/resources/codegen-resources/waiters-2.json) | VirtualEdgeNetworkGatewayRouteTableAssociationDeleteComplete | DescribeVirtualEdgeNetworkGatewayRouteTableAssociations | 10s | 30 |
+| [ec2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ec2/src/main/resources/codegen-resources/waiters-2.json) | VirtualEdgeNetworkGatewayRouteTableCreateComplete | DescribeVirtualEdgeNetworkGatewayRouteTables | 10s | 30 |
+| [ec2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ec2/src/main/resources/codegen-resources/waiters-2.json) | VirtualEdgeNetworkGatewayRouteTableDeleteComplete | DescribeVirtualEdgeNetworkGatewayRouteTables | 10s | 30 |
+| [ec2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ec2/src/main/resources/codegen-resources/waiters-2.json) | VirtualEdgeNetworkRouteServerPeerCreateComplete | DescribeVirtualEdgeNetworkRouteServerPeers | 10s | 30 |
+| [ec2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ec2/src/main/resources/codegen-resources/waiters-2.json) | VirtualEdgeNetworkRouteServerPeerDeleteComplete | DescribeVirtualEdgeNetworkRouteServerPeers | 10s | 30 |
 | [ec2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ec2/src/main/resources/codegen-resources/waiters-2.json) | VolumeAvailable | DescribeVolumes | 15s | 40 |
 | [ec2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ec2/src/main/resources/codegen-resources/waiters-2.json) | VolumeDeleted | DescribeVolumes | 15s | 40 |
 | [ec2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ec2/src/main/resources/codegen-resources/waiters-2.json) | VolumeInUse | DescribeVolumes | 15s | 40 |
@@ -149,6 +165,7 @@ For more, see [Every AWS SDK Waiter](https://kieran.casa/every-waiter/) on my bl
 | [ec2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ec2/src/main/resources/codegen-resources/waiters-2.json) | VpnConnectionDeleted | DescribeVpnConnections | 15s | 40 |
 | [ecr](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ecr/src/main/resources/codegen-resources/waiters-2.json) | ImageScanComplete | DescribeImageScanFindings | 5s | 60 |
 | [ecr](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ecr/src/main/resources/codegen-resources/waiters-2.json) | LifecyclePolicyPreviewComplete | GetLifecyclePolicyPreview | 5s | 20 |
+| [ecrpublic](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ecrpublic/src/main/resources/codegen-resources/waiters-2.json) | ImageScanComplete | DescribeImageScanFindings | 10s | 30 |
 | [ecs](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ecs/src/main/resources/codegen-resources/waiters-2.json) | DaemonActive | DescribeDaemon | 15s | 8 |
 | [ecs](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ecs/src/main/resources/codegen-resources/waiters-2.json) | DaemonDeploymentStopped | DescribeDaemonDeployments | 15s | 8 |
 | [ecs](https://github.com/aws/aws-sdk-java-v2/blob/master/services/ecs/src/main/resources/codegen-resources/waiters-2.json) | DaemonDeploymentSuccessful | DescribeDaemonDeployments | 15s | 8 |
