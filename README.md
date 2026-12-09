@@ -249,6 +249,8 @@ For more, see [Every AWS SDK Waiter](https://kieran.casa/every-waiter/) on my bl
 | [lambda](https://github.com/aws/aws-sdk-java-v2/blob/master/services/lambda/src/main/resources/codegen-resources/waiters-2.json) | FunctionExists | GetFunction | 1s | 20 |
 | [lambda](https://github.com/aws/aws-sdk-java-v2/blob/master/services/lambda/src/main/resources/codegen-resources/waiters-2.json) | FunctionUpdated | GetFunctionConfiguration | 5s | 60 |
 | [lambda](https://github.com/aws/aws-sdk-java-v2/blob/master/services/lambda/src/main/resources/codegen-resources/waiters-2.json) | FunctionUpdatedV2 | GetFunction | 1s | 300 |
+| [lambda](https://github.com/aws/aws-sdk-java-v2/blob/master/services/lambda/src/main/resources/codegen-resources/waiters-2.json) | LayerActive | GetLayer | 1s | 300 |
+| [lambda](https://github.com/aws/aws-sdk-java-v2/blob/master/services/lambda/src/main/resources/codegen-resources/waiters-2.json) | LayerUpdated | GetLayer | 1s | 300 |
 | [lambda](https://github.com/aws/aws-sdk-java-v2/blob/master/services/lambda/src/main/resources/codegen-resources/waiters-2.json) | PublishedVersionActive | GetFunctionConfiguration | 5s | 312 |
 | [lambdacore](https://github.com/aws/aws-sdk-java-v2/blob/master/services/lambdacore/src/main/resources/codegen-resources/waiters-2.json) | RuntimeAliasActive | GetRuntimeAlias | 2s | 60 |
 | [lambdacore](https://github.com/aws/aws-sdk-java-v2/blob/master/services/lambdacore/src/main/resources/codegen-resources/waiters-2.json) | RuntimeVersionActive | GetRuntimeVersion | 2s | 60 |
