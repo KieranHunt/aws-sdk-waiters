@@ -244,6 +244,7 @@ For more, see [Every AWS SDK Waiter](https://kieran.casa/every-waiter/) on my bl
 | [kinesis](https://github.com/aws/aws-sdk-java-v2/blob/master/services/kinesis/src/main/resources/codegen-resources/waiters-2.json) | ChannelActive | DescribeChannel | 10s | 18 |
 | [kinesis](https://github.com/aws/aws-sdk-java-v2/blob/master/services/kinesis/src/main/resources/codegen-resources/waiters-2.json) | StreamExists | DescribeStream | 10s | 18 |
 | [kinesis](https://github.com/aws/aws-sdk-java-v2/blob/master/services/kinesis/src/main/resources/codegen-resources/waiters-2.json) | StreamNotExists | DescribeStream | 10s | 18 |
+| [kiroadmin](https://github.com/aws/aws-sdk-java-v2/blob/master/services/kiroadmin/src/main/resources/codegen-resources/waiters-2.json) | ProfileActive | ListProfiles | 2s | 60 |
 | [lambda](https://github.com/aws/aws-sdk-java-v2/blob/master/services/lambda/src/main/resources/codegen-resources/waiters-2.json) | FunctionActive | GetFunctionConfiguration | 5s | 60 |
 | [lambda](https://github.com/aws/aws-sdk-java-v2/blob/master/services/lambda/src/main/resources/codegen-resources/waiters-2.json) | FunctionActiveV2 | GetFunction | 1s | 300 |
 | [lambda](https://github.com/aws/aws-sdk-java-v2/blob/master/services/lambda/src/main/resources/codegen-resources/waiters-2.json) | FunctionExists | GetFunction | 1s | 20 |
